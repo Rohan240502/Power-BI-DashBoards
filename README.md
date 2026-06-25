@@ -171,7 +171,7 @@ Through these dashboards, I demonstrate my ability to:
 
 ## 🤝 Connect With Me
 
-* 💼 LinkedIn: (https://www.linkedin.com/in/rohan-yadav-9ba514249/)
+* 💼 LinkedIn: [Linkedin](https://www.linkedin.com/in/rohan-yadav-9ba514249/)
 * 🧑‍💻 GitHub: [Rohan240502](https://github.com/Rohan240502)
 * 📧 Email: rohan.yadav.dev@gmail.com
 
