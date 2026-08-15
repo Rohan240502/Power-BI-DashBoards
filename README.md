@@ -129,14 +129,19 @@ For multiple dashboards, you can use:
 
 ```md
 
+---
 
-![Spotify Dashboard]("Spotify.png")
+📸 Dashboard Previews
 
-![Store Sales Dashboard]("Sales.png")
+![Spotify Dashboard](Spotify.png)
 
-![Global Sales Dashboard]("Global Sales.png")
+![Store Sales Dashboard](Sales.png)
 
-![Hospital Analysis Dashboard]("Hospital.png") 
+![Global Sales Dashboard](Global Sales.png)
+
+![Hospital Analysis Dashboard](Hospital.png)
+
+---
 ```
 
 Create an `images` folder in this repository and upload dashboard screenshots there.
