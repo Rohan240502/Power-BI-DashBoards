@@ -130,13 +130,13 @@ For multiple dashboards, you can use:
 ```md
 
 
-![Spotify Dashboard]("C:\Users\rohan\OneDrive\Pictures\Screenshots\Screenshot 2026-08-15 210320.png"))
+![Spotify Dashboard]("Spotify.png"))
 
-![Store Sales Dashboard](["C:\Users\rohan\OneDrive\Pictures\Screenshots\Screenshot 2026-08-15 210744.png"))
+![Store Sales Dashboard](["Sales.png"))
 
-![Global Sales Dashboard](["C:\Users\rohan\OneDrive\Pictures\Screenshots\Screenshot 2026-08-15 210713.png"))
+![Global Sales Dashboard](["Global Sales.png"))
 
-![Hospital Analysis Dashboard]("C:\Users\rohan\OneDrive\Pictures\Screenshots\Screenshot 2026-08-15 210639.png"))
+![Hospital Analysis Dashboard]("Hospital.png"))
 ```
 
 Create an `images` folder in this repository and upload dashboard screenshots there.
