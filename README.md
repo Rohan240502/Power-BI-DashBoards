@@ -123,16 +123,12 @@ Upcoming dashboard ideas may include:
 
 ## 📸 Dashboard Previews
 
-You can add screenshots of dashboards here:
 
-```md
-![Dashboard Preview](images/dashboard-preview.png)
-```
 
 For multiple dashboards, you can use:
 
 ```md
-![IndiGo Dashboard](images/indigo-dashboard.png)
+
 
 ![Spotify Dashboard]([images/spotify-dashboard.png](https://drive.google.com/file/d/1xr7jE1c5THf1Hdr4-cwuJ4HQkEl_N9Dq/view?usp=sharing))
 
