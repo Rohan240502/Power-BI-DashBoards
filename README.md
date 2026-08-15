@@ -123,28 +123,13 @@ Upcoming dashboard ideas may include:
 
 ## 📸 Dashboard Previews
 
-
-
-For multiple dashboards, you can use:
-
-```md
-
----
-
-📸 Dashboard Previews
-
 ![Spotify Dashboard](Spotify.png)
 
 ![Store Sales Dashboard](Sales.png)
 
-![Global Sales Dashboard](Global Sales.png)
+![Global Sales Dashboard](Global%20Sales.png)
 
 ![Hospital Analysis Dashboard](Hospital.png)
-
----
-```
-
-Create an `images` folder in this repository and upload dashboard screenshots there.
 
 ---
 
@@ -158,13 +143,11 @@ Power-BI-DashBoards/
 ├── Store Sales.pbix
 ├── Global_Sales_Analysis.pbix
 ├── Hospital_Analysis_Dashboard.pbix
+├── Spotify.png
+├── Sales.png
+├── Global Sales.png
+├── Hospital.png
 ├── README.md
-└── images/
-    ├── indigo-dashboard.png
-    ├── spotify-dashboard.png
-    ├── store-sales-dashboard.png
-    ├── global-sales-dashboard.png
-    └── hospital-analysis-dashboard.png
 ```
 
 As more dashboards are added, this structure will be updated. 📂✨
