@@ -130,13 +130,13 @@ For multiple dashboards, you can use:
 ```md
 
 
-![Spotify Dashboard]([images/spotify-dashboard.png](https://drive.google.com/file/d/1xr7jE1c5THf1Hdr4-cwuJ4HQkEl_N9Dq/view?usp=sharing))
+![Spotify Dashboard]("C:\Users\rohan\OneDrive\Pictures\Screenshots\Screenshot 2026-08-15 210320.png"))
 
-![Store Sales Dashboard]([images/store-sales-dashboard.png](https://drive.google.com/file/d/1rGaUUGOthegbxrWFtatvAkYuAlNImFvH/view?usp=sharing))
+![Store Sales Dashboard](["C:\Users\rohan\OneDrive\Pictures\Screenshots\Screenshot 2026-08-15 210744.png"))
 
-![Global Sales Dashboard]([images/global-sales-dashboard.png](https://drive.google.com/file/d/1os5D7KomYZ_g38aD7J4Neirxbp5e9l5F/view?usp=sharing))
+![Global Sales Dashboard](["C:\Users\rohan\OneDrive\Pictures\Screenshots\Screenshot 2026-08-15 210713.png"))
 
-![Hospital Analysis Dashboard]([images/hospital-analysis-dashboard.png](https://drive.google.com/file/d/1X64ZV2aoiPqorXIm5E94X3rhMUaI2lY8/view?usp=sharing))
+![Hospital Analysis Dashboard]("C:\Users\rohan\OneDrive\Pictures\Screenshots\Screenshot 2026-08-15 210639.png"))
 ```
 
 Create an `images` folder in this repository and upload dashboard screenshots there.
